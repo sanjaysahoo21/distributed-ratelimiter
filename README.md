@@ -79,4 +79,4 @@ curl -i -X DELETE http://localhost:8080/api/rate-limit/reset/key123
 ## Notes
 
 - The default limit is 10 requests per minute for API keys without a custom configuration.
-- Redis errors are converted to HTTP 500 
+- Redis errors are converted to HTTP 500 responses.
